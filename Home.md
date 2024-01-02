@@ -1,4 +1,5 @@
 Welcome to the basics wiki!
 
-[[Concepts]]
+[[Concepts]] 
+***
 [[Variables]]
